@@ -1,0 +1,48 @@
+.nutrition-page {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #111726;
+  color: #e6edf3;
+  border-radius: 12px;
+}
+
+.food-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.food-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background-color: #0f1524;
+  color: #e6edf3;
+}
+
+.food-input button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background-color: #3cb371;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.food-input button:hover {
+  background-color: #36a36a;
+}
+
+.logged-foods {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.logged-foods li {
+  padding: 6px 0;
+  border-bottom: 1px solid #20283a;
+}

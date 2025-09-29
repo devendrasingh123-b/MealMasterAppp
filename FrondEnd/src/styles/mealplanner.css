@@ -1,0 +1,51 @@
+.meal-planner-page {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background: #111726;
+  color: #e6edf3;
+}
+
+.recipe-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.recipe-card {
+  background: #111726;
+  border: 1px solid #20283a;
+  border-radius: 12px;
+  padding: 12px;
+  width: 220px;
+}
+
+.planner-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+}
+
+.planner-day {
+  background: #111726;
+  border: 1px solid #20283a;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.meal-slot {
+  background: #0f1524;
+  border: 1px solid #20283a;
+  border-radius: 8px;
+  padding: 6px;
+  margin-top: 6px;
+  text-align: center;
+}
